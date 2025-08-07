@@ -95,11 +95,3 @@ This project was built to:
 Built by **Abhay Ugale**  
 Available for freelance projects focused on data & web
 
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.  
-You are free to use, modify, and distribute this project with attribution.
-
-See [LICENSE](LICENSE) file for details.
