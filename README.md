@@ -93,7 +93,6 @@ This project was built to:
 ## 📬 Contact
 
 Built by **Abhay Ugale**  
-Dream Job: **Business Analyst**  
 Available for freelance projects focused on data & web
 
 ---
